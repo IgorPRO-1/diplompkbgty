@@ -1,0 +1,1973 @@
+[26-Apr-2025 13:41:23 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:41:23 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:41:23 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-cashier-411726.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php5B83.tmp
+            [error] => 0
+            [size] => 30541
+        )
+
+)
+
+[26-Apr-2025 13:41:23 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:41:23 Europe/Moscow] Started transaction
+[26-Apr-2025 13:41:23 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:41:23 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cb853dc3ad.png
+[26-Apr-2025 13:41:23 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cb853dc3ad.png
+[26-Apr-2025 13:41:23 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 13:41:23 Europe/Moscow] Processing username update
+[26-Apr-2025 13:41:23 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 13:41:23 Europe/Moscow] Transaction committed
+[26-Apr-2025 13:41:23 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 13:41:23 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 13:41:23 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cb853dc3ad.png
+)
+
+[26-Apr-2025 13:41:23 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:41:23 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:41:23 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-cashier-411726.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php5B84.tmp
+            [error] => 0
+            [size] => 30541
+        )
+
+)
+
+[26-Apr-2025 13:41:23 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:41:23 Europe/Moscow] Started transaction
+[26-Apr-2025 13:41:23 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:41:23 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cb853e2a0a.png
+[26-Apr-2025 13:41:23 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cb853e2a0a.png
+[26-Apr-2025 13:41:23 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb853dc3ad.png
+[26-Apr-2025 13:41:23 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 13:41:23 Europe/Moscow] Processing username update
+[26-Apr-2025 13:41:23 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 13:41:23 Europe/Moscow] Transaction committed
+[26-Apr-2025 13:41:23 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 13:41:23 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 13:41:23 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cb853e2a0a.png
+)
+
+[26-Apr-2025 13:41:23 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:41:23 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:41:23 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-cashier-411726.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php5BA4.tmp
+            [error] => 0
+            [size] => 30541
+        )
+
+)
+
+[26-Apr-2025 13:41:23 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:41:23 Europe/Moscow] Started transaction
+[26-Apr-2025 13:41:23 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:41:23 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cb853ef024.png
+[26-Apr-2025 13:41:23 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cb853ef024.png
+[26-Apr-2025 13:41:23 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb853e2a0a.png
+[26-Apr-2025 13:41:23 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 13:41:23 Europe/Moscow] Processing username update
+[26-Apr-2025 13:41:23 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 13:41:23 Europe/Moscow] Transaction committed
+[26-Apr-2025 13:41:23 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 13:41:23 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 13:41:23 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cb853ef024.png
+)
+
+[26-Apr-2025 13:41:38 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:41:38 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:41:38 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => 09902264-845c-4764-b3b0-49ba1e8f3cfc.webp
+            [type] => image/webp
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php94F5.tmp
+            [error] => 0
+            [size] => 471714
+        )
+
+)
+
+[26-Apr-2025 13:41:38 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:41:38 Europe/Moscow] Started transaction
+[26-Apr-2025 13:41:38 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:41:38 Europe/Moscow] Error in profile update: Разрешены только изображения форматов JPG, PNG и GIF
+[26-Apr-2025 13:41:38 Europe/Moscow] Stack trace: #0 {main}
+[26-Apr-2025 13:41:38 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Произошла ошибка при обновлении профиля: Разрешены только изображения форматов JPG, PNG и GIF
+)
+
+[26-Apr-2025 13:41:38 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:41:38 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:41:38 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => 09902264-845c-4764-b3b0-49ba1e8f3cfc.webp
+            [type] => image/webp
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php94F6.tmp
+            [error] => 0
+            [size] => 471714
+        )
+
+)
+
+[26-Apr-2025 13:41:38 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:41:38 Europe/Moscow] Started transaction
+[26-Apr-2025 13:41:38 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:41:38 Europe/Moscow] Error in profile update: Разрешены только изображения форматов JPG, PNG и GIF
+[26-Apr-2025 13:41:38 Europe/Moscow] Stack trace: #0 {main}
+[26-Apr-2025 13:41:38 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Произошла ошибка при обновлении профиля: Разрешены только изображения форматов JPG, PNG и GIF
+)
+
+[26-Apr-2025 13:41:38 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:41:38 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:41:38 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => 09902264-845c-4764-b3b0-49ba1e8f3cfc.webp
+            [type] => image/webp
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php9516.tmp
+            [error] => 0
+            [size] => 471714
+        )
+
+)
+
+[26-Apr-2025 13:41:38 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:41:38 Europe/Moscow] Started transaction
+[26-Apr-2025 13:41:38 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:41:38 Europe/Moscow] Error in profile update: Разрешены только изображения форматов JPG, PNG и GIF
+[26-Apr-2025 13:41:38 Europe/Moscow] Stack trace: #0 {main}
+[26-Apr-2025 13:41:38 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Произошла ошибка при обновлении профиля: Разрешены только изображения форматов JPG, PNG и GIF
+)
+
+[26-Apr-2025 13:41:51 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:41:51 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:41:51 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => Пример блок - схемы.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpC81E.tmp
+            [error] => 0
+            [size] => 51333
+        )
+
+)
+
+[26-Apr-2025 13:41:51 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:41:51 Europe/Moscow] Started transaction
+[26-Apr-2025 13:41:51 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:41:51 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cb86fa4fb1.jpg
+[26-Apr-2025 13:41:51 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cb86fa4fb1.jpg
+[26-Apr-2025 13:41:51 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb853ef024.png
+[26-Apr-2025 13:41:51 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 13:41:51 Europe/Moscow] Processing username update
+[26-Apr-2025 13:41:51 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 13:41:51 Europe/Moscow] Transaction committed
+[26-Apr-2025 13:41:51 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 13:41:51 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 13:41:51 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cb86fa4fb1.jpg
+)
+
+[26-Apr-2025 13:41:51 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:41:51 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:41:51 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => Пример блок - схемы.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpC81F.tmp
+            [error] => 0
+            [size] => 51333
+        )
+
+)
+
+[26-Apr-2025 13:41:51 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:41:51 Europe/Moscow] Started transaction
+[26-Apr-2025 13:41:51 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:41:51 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cb86fab1a8.jpg
+[26-Apr-2025 13:41:51 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cb86fab1a8.jpg
+[26-Apr-2025 13:41:51 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb86fa4fb1.jpg
+[26-Apr-2025 13:41:51 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 13:41:51 Europe/Moscow] Processing username update
+[26-Apr-2025 13:41:51 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 13:41:51 Europe/Moscow] Transaction committed
+[26-Apr-2025 13:41:51 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 13:41:51 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 13:41:51 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cb86fab1a8.jpg
+)
+
+[26-Apr-2025 13:41:51 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:41:51 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:41:51 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => Пример блок - схемы.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpC82F.tmp
+            [error] => 0
+            [size] => 51333
+        )
+
+)
+
+[26-Apr-2025 13:41:51 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:41:51 Europe/Moscow] Started transaction
+[26-Apr-2025 13:41:51 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:41:51 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cb86fb003c.jpg
+[26-Apr-2025 13:41:51 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cb86fb003c.jpg
+[26-Apr-2025 13:41:51 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb86fab1a8.jpg
+[26-Apr-2025 13:41:51 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 13:41:51 Europe/Moscow] Processing username update
+[26-Apr-2025 13:41:51 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 13:41:51 Europe/Moscow] Transaction committed
+[26-Apr-2025 13:41:51 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 13:41:51 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 13:41:51 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cb86fb003c.jpg
+)
+
+[26-Apr-2025 13:42:05 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:42:05 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:42:05 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-accounting-9428253.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpFC21.tmp
+            [error] => 0
+            [size] => 18082
+        )
+
+)
+
+[26-Apr-2025 13:42:05 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:42:05 Europe/Moscow] Started transaction
+[26-Apr-2025 13:42:05 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:42:05 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cb87d02f11.png
+[26-Apr-2025 13:42:05 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cb87d02f11.png
+[26-Apr-2025 13:42:05 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb86fb003c.jpg
+[26-Apr-2025 13:42:05 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 13:42:05 Europe/Moscow] Processing username update
+[26-Apr-2025 13:42:05 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 13:42:05 Europe/Moscow] Transaction committed
+[26-Apr-2025 13:42:05 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 13:42:05 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 13:42:05 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cb87d02f11.png
+)
+
+[26-Apr-2025 13:42:05 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:42:05 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:42:05 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-accounting-9428253.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpFC32.tmp
+            [error] => 0
+            [size] => 18082
+        )
+
+)
+
+[26-Apr-2025 13:42:05 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:42:05 Europe/Moscow] Started transaction
+[26-Apr-2025 13:42:05 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:42:05 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cb87d095d5.png
+[26-Apr-2025 13:42:05 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cb87d095d5.png
+[26-Apr-2025 13:42:05 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb87d02f11.png
+[26-Apr-2025 13:42:05 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 13:42:05 Europe/Moscow] Processing username update
+[26-Apr-2025 13:42:05 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 13:42:05 Europe/Moscow] Transaction committed
+[26-Apr-2025 13:42:05 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 13:42:05 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 13:42:05 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cb87d095d5.png
+)
+
+[26-Apr-2025 13:42:05 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:42:05 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:42:05 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-accounting-9428253.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpFC42.tmp
+            [error] => 0
+            [size] => 18082
+        )
+
+)
+
+[26-Apr-2025 13:42:05 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:42:05 Europe/Moscow] Started transaction
+[26-Apr-2025 13:42:05 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:42:05 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cb87d0f7ca.png
+[26-Apr-2025 13:42:05 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cb87d0f7ca.png
+[26-Apr-2025 13:42:05 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb87d095d5.png
+[26-Apr-2025 13:42:05 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 13:42:05 Europe/Moscow] Processing username update
+[26-Apr-2025 13:42:05 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 13:42:05 Europe/Moscow] Transaction committed
+[26-Apr-2025 13:42:05 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 13:42:05 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 13:42:05 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cb87d0f7ca.png
+)
+
+[26-Apr-2025 13:42:33 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:42:33 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:42:33 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-accounting-9428253.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php6A5F.tmp
+            [error] => 0
+            [size] => 18082
+        )
+
+)
+
+[26-Apr-2025 13:42:33 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:42:33 Europe/Moscow] Started transaction
+[26-Apr-2025 13:42:33 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:42:33 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cb8993b304.png
+[26-Apr-2025 13:42:33 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cb8993b304.png
+[26-Apr-2025 13:42:33 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb87d0f7ca.png
+[26-Apr-2025 13:42:33 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 13:42:33 Europe/Moscow] Processing username update
+[26-Apr-2025 13:42:33 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 13:42:33 Europe/Moscow] Transaction committed
+[26-Apr-2025 13:42:33 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 13:42:33 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 13:42:33 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cb8993b304.png
+)
+
+[26-Apr-2025 13:42:33 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:42:33 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:42:33 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-accounting-9428253.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php6A6F.tmp
+            [error] => 0
+            [size] => 18082
+        )
+
+)
+
+[26-Apr-2025 13:42:33 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:42:33 Europe/Moscow] Started transaction
+[26-Apr-2025 13:42:33 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:42:33 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cb89946fd0.png
+[26-Apr-2025 13:42:33 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cb89946fd0.png
+[26-Apr-2025 13:42:33 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb8993b304.png
+[26-Apr-2025 13:42:33 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 13:42:33 Europe/Moscow] Processing username update
+[26-Apr-2025 13:42:33 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 13:42:33 Europe/Moscow] Transaction committed
+[26-Apr-2025 13:42:33 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 13:42:33 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 13:42:33 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cb89946fd0.png
+)
+
+[26-Apr-2025 13:42:33 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 13:42:33 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 13:42:33 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-accounting-9428253.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php6A70.tmp
+            [error] => 0
+            [size] => 18082
+        )
+
+)
+
+[26-Apr-2025 13:42:33 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 13:42:33 Europe/Moscow] Started transaction
+[26-Apr-2025 13:42:33 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 13:42:33 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cb899528b4.png
+[26-Apr-2025 13:42:33 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cb899528b4.png
+[26-Apr-2025 13:42:33 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb89946fd0.png
+[26-Apr-2025 13:42:33 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 13:42:33 Europe/Moscow] Processing username update
+[26-Apr-2025 13:42:33 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 13:42:33 Europe/Moscow] Transaction committed
+[26-Apr-2025 13:42:33 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 13:42:33 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 13:42:33 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cb899528b4.png
+)
+
+[26-Apr-2025 14:30:10 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:30:10 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:30:10 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-accounting-6059832.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php3E2.tmp
+            [error] => 0
+            [size] => 52678
+        )
+
+)
+
+[26-Apr-2025 14:30:10 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:30:10 Europe/Moscow] Started transaction
+[26-Apr-2025 14:30:10 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:30:10 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc3c28701b.png
+[26-Apr-2025 14:30:10 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc3c28701b.png
+[26-Apr-2025 14:30:10 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb899528b4.png
+[26-Apr-2025 14:30:10 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:30:10 Europe/Moscow] Processing username update
+[26-Apr-2025 14:30:10 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:30:10 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:30:10 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:30:10 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:30:10 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc3c28701b.png
+)
+
+[26-Apr-2025 14:30:10 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:30:10 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:30:10 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-accounting-6059832.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php3E3.tmp
+            [error] => 0
+            [size] => 52678
+        )
+
+)
+
+[26-Apr-2025 14:30:10 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:30:10 Europe/Moscow] Started transaction
+[26-Apr-2025 14:30:10 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:30:10 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc3c293aeb.png
+[26-Apr-2025 14:30:10 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc3c293aeb.png
+[26-Apr-2025 14:30:10 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc3c28701b.png
+[26-Apr-2025 14:30:10 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:30:10 Europe/Moscow] Processing username update
+[26-Apr-2025 14:30:10 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:30:10 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:30:10 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:30:10 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:30:10 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc3c293aeb.png
+)
+
+[26-Apr-2025 14:30:10 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:30:10 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:30:10 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-accounting-6059832.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php403.tmp
+            [error] => 0
+            [size] => 52678
+        )
+
+)
+
+[26-Apr-2025 14:30:10 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:30:10 Europe/Moscow] Started transaction
+[26-Apr-2025 14:30:10 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:30:10 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc3c2998a9.png
+[26-Apr-2025 14:30:10 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc3c2998a9.png
+[26-Apr-2025 14:30:10 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc3c293aeb.png
+[26-Apr-2025 14:30:10 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:30:10 Europe/Moscow] Processing username update
+[26-Apr-2025 14:30:10 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:30:10 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:30:10 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:30:10 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:30:10 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc3c2998a9.png
+)
+
+[26-Apr-2025 14:32:44 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:32:44 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:32:44 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => https___proguns.ru_wp-content_uploads_2021_08_04-invsilouette.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php5D26.tmp
+            [error] => 0
+            [size] => 87513
+        )
+
+)
+
+[26-Apr-2025 14:32:44 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:32:44 Europe/Moscow] Started transaction
+[26-Apr-2025 14:32:44 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:32:44 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc45c7674b.png
+[26-Apr-2025 14:32:44 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc45c7674b.png
+[26-Apr-2025 14:32:44 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cb79955135.png
+[26-Apr-2025 14:32:44 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:32:44 Europe/Moscow] Processing username update
+[26-Apr-2025 14:32:44 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:32:44 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:32:44 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:32:44 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:32:44 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc45c7674b.png
+)
+
+[26-Apr-2025 14:32:44 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:32:44 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:32:44 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => https___proguns.ru_wp-content_uploads_2021_08_04-invsilouette.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php5D37.tmp
+            [error] => 0
+            [size] => 87513
+        )
+
+)
+
+[26-Apr-2025 14:32:44 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:32:44 Europe/Moscow] Started transaction
+[26-Apr-2025 14:32:44 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:32:44 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc45c7e4c5.png
+[26-Apr-2025 14:32:44 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc45c7e4c5.png
+[26-Apr-2025 14:32:44 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc45c7674b.png
+[26-Apr-2025 14:32:44 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:32:44 Europe/Moscow] Processing username update
+[26-Apr-2025 14:32:44 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:32:44 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:32:44 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:32:44 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:32:44 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc45c7e4c5.png
+)
+
+[26-Apr-2025 14:32:44 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:32:44 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:32:44 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => https___proguns.ru_wp-content_uploads_2021_08_04-invsilouette.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php5D57.tmp
+            [error] => 0
+            [size] => 87513
+        )
+
+)
+
+[26-Apr-2025 14:32:44 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:32:44 Europe/Moscow] Started transaction
+[26-Apr-2025 14:32:44 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:32:44 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc45c85086.png
+[26-Apr-2025 14:32:44 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc45c85086.png
+[26-Apr-2025 14:32:44 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc45c7e4c5.png
+[26-Apr-2025 14:32:44 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:32:44 Europe/Moscow] Processing username update
+[26-Apr-2025 14:32:44 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:32:44 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:32:44 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:32:44 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(171): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:32:44 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc45c85086.png
+)
+
+[26-Apr-2025 14:33:57 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:33:57 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:33:57 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-production-7654993.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php7B7A.tmp
+            [error] => 0
+            [size] => 39002
+        )
+
+)
+
+[26-Apr-2025 14:33:57 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:33:57 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:33:57 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:33:57 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:33:57 Europe/Moscow] Started transaction
+[26-Apr-2025 14:33:57 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:33:57 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc4a5bf0fb.png
+[26-Apr-2025 14:33:57 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc4a5bf0fb.png
+[26-Apr-2025 14:33:57 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc45c85086.png
+[26-Apr-2025 14:33:57 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:33:57 Europe/Moscow] Processing username update
+[26-Apr-2025 14:33:57 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:33:57 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:33:57 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:33:57 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:33:57 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc4a5bf0fb.png
+)
+
+[26-Apr-2025 14:33:57 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:33:57 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:33:57 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-production-7654993.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php7B7B.tmp
+            [error] => 0
+            [size] => 39002
+        )
+
+)
+
+[26-Apr-2025 14:33:57 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:33:57 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:33:57 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:33:57 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:33:57 Europe/Moscow] Started transaction
+[26-Apr-2025 14:33:57 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:33:57 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc4a5c74be.png
+[26-Apr-2025 14:33:57 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc4a5c74be.png
+[26-Apr-2025 14:33:57 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc4a5bf0fb.png
+[26-Apr-2025 14:33:57 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:33:57 Europe/Moscow] Processing username update
+[26-Apr-2025 14:33:57 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:33:57 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:33:57 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:33:57 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:33:57 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc4a5c74be.png
+)
+
+[26-Apr-2025 14:33:57 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:33:57 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:33:57 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-production-7654993.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\php7B9C.tmp
+            [error] => 0
+            [size] => 39002
+        )
+
+)
+
+[26-Apr-2025 14:33:57 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:33:57 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:33:57 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:33:57 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:33:57 Europe/Moscow] Started transaction
+[26-Apr-2025 14:33:57 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:33:57 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc4a5d07a1.png
+[26-Apr-2025 14:33:57 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc4a5d07a1.png
+[26-Apr-2025 14:33:57 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc4a5c74be.png
+[26-Apr-2025 14:33:57 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:33:57 Europe/Moscow] Processing username update
+[26-Apr-2025 14:33:57 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:33:57 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:33:57 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:33:57 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:33:57 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc4a5d07a1.png
+)
+
+[26-Apr-2025 14:35:29 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:35:29 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:35:29 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => mezhkomnatnaya-dver-mascot-8441-mbl-matovyy-belosnezhnyy.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpE399.tmp
+            [error] => 0
+            [size] => 11522
+        )
+
+)
+
+[26-Apr-2025 14:35:29 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:35:29 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:35:29 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:35:29 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:35:29 Europe/Moscow] Started transaction
+[26-Apr-2025 14:35:29 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:35:29 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc501ec9ae.png
+[26-Apr-2025 14:35:29 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc501ec9ae.png
+[26-Apr-2025 14:35:29 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc4a5d07a1.png
+[26-Apr-2025 14:35:29 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:35:29 Europe/Moscow] Processing username update
+[26-Apr-2025 14:35:29 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:35:29 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:35:29 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:35:29 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:35:29 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc501ec9ae.png
+)
+
+[26-Apr-2025 14:35:29 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:35:29 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:35:29 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => mezhkomnatnaya-dver-mascot-8441-mbl-matovyy-belosnezhnyy.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpE39A.tmp
+            [error] => 0
+            [size] => 11522
+        )
+
+)
+
+[26-Apr-2025 14:35:29 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:35:29 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:35:29 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:35:29 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:35:29 Europe/Moscow] Started transaction
+[26-Apr-2025 14:35:29 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:35:29 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc501f3bbc.png
+[26-Apr-2025 14:35:30 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc501f3bbc.png
+[26-Apr-2025 14:35:30 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc501ec9ae.png
+[26-Apr-2025 14:35:30 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:35:30 Europe/Moscow] Processing username update
+[26-Apr-2025 14:35:30 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:35:30 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:35:30 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:35:30 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:35:30 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc501f3bbc.png
+)
+
+[26-Apr-2025 14:35:30 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:35:30 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:35:30 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => mezhkomnatnaya-dver-mascot-8441-mbl-matovyy-belosnezhnyy.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpE3BA.tmp
+            [error] => 0
+            [size] => 11522
+        )
+
+)
+
+[26-Apr-2025 14:35:30 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:35:30 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:35:30 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:35:30 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:35:30 Europe/Moscow] Started transaction
+[26-Apr-2025 14:35:30 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:35:30 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc5020608a.png
+[26-Apr-2025 14:35:30 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc5020608a.png
+[26-Apr-2025 14:35:30 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc501f3bbc.png
+[26-Apr-2025 14:35:30 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:35:30 Europe/Moscow] Processing username update
+[26-Apr-2025 14:35:30 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:35:30 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:35:30 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:35:30 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:35:30 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc5020608a.png
+)
+
+[26-Apr-2025 14:36:21 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:36:21 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:36:21 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => mezhkomnatnaya-dver-mascot-8451-mkls-matovyy-klassicheskiy-seryy.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpAD06.tmp
+            [error] => 0
+            [size] => 152489
+        )
+
+)
+
+[26-Apr-2025 14:36:21 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:36:21 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:36:21 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:36:21 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:36:21 Europe/Moscow] Started transaction
+[26-Apr-2025 14:36:21 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:36:21 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc53583078.png
+[26-Apr-2025 14:36:21 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc53583078.png
+[26-Apr-2025 14:36:21 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc5020608a.png
+[26-Apr-2025 14:36:21 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:36:21 Europe/Moscow] Processing username update
+[26-Apr-2025 14:36:21 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:36:21 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:36:21 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:36:21 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:36:21 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc53583078.png
+)
+
+[26-Apr-2025 14:36:21 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:36:21 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:36:21 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => mezhkomnatnaya-dver-mascot-8451-mkls-matovyy-klassicheskiy-seryy.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpAD17.tmp
+            [error] => 0
+            [size] => 152489
+        )
+
+)
+
+[26-Apr-2025 14:36:21 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:36:21 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:36:21 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:36:21 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:36:21 Europe/Moscow] Started transaction
+[26-Apr-2025 14:36:21 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:36:21 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc5358a3fa.png
+[26-Apr-2025 14:36:21 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc5358a3fa.png
+[26-Apr-2025 14:36:21 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc53583078.png
+[26-Apr-2025 14:36:21 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:36:21 Europe/Moscow] Processing username update
+[26-Apr-2025 14:36:21 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:36:21 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:36:21 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:36:21 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:36:21 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc5358a3fa.png
+)
+
+[26-Apr-2025 14:36:21 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:36:21 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:36:21 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => mezhkomnatnaya-dver-mascot-8451-mkls-matovyy-klassicheskiy-seryy.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpAD37.tmp
+            [error] => 0
+            [size] => 152489
+        )
+
+)
+
+[26-Apr-2025 14:36:21 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:36:21 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:36:21 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:36:21 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:36:21 Europe/Moscow] Started transaction
+[26-Apr-2025 14:36:21 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:36:21 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc53590f73.png
+[26-Apr-2025 14:36:21 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc53590f73.png
+[26-Apr-2025 14:36:21 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc5358a3fa.png
+[26-Apr-2025 14:36:21 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:36:21 Europe/Moscow] Processing username update
+[26-Apr-2025 14:36:21 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:36:21 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:36:21 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:36:21 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:36:21 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc53590f73.png
+)
+
+[26-Apr-2025 14:36:26 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:36:26 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:36:26 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => mezhkomnatnaya-dver-mascot-8451-mkls-matovyy-klassicheskiy-seryy.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpC043.tmp
+            [error] => 0
+            [size] => 152489
+        )
+
+)
+
+[26-Apr-2025 14:36:26 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:36:26 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:36:26 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:36:26 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:36:26 Europe/Moscow] Started transaction
+[26-Apr-2025 14:36:26 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:36:26 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc53a6f17e.png
+[26-Apr-2025 14:36:26 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc53a6f17e.png
+[26-Apr-2025 14:36:26 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc53590f73.png
+[26-Apr-2025 14:36:26 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:36:26 Europe/Moscow] Processing username update
+[26-Apr-2025 14:36:26 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:36:26 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:36:26 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:36:26 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:36:26 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc53a6f17e.png
+)
+
+[26-Apr-2025 14:36:26 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:36:26 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:36:26 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => mezhkomnatnaya-dver-mascot-8451-mkls-matovyy-klassicheskiy-seryy.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpC044.tmp
+            [error] => 0
+            [size] => 152489
+        )
+
+)
+
+[26-Apr-2025 14:36:26 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:36:26 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:36:26 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:36:26 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:36:26 Europe/Moscow] Started transaction
+[26-Apr-2025 14:36:26 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:36:26 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc53a7a8c6.png
+[26-Apr-2025 14:36:26 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc53a7a8c6.png
+[26-Apr-2025 14:36:26 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc53a6f17e.png
+[26-Apr-2025 14:36:26 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:36:26 Europe/Moscow] Processing username update
+[26-Apr-2025 14:36:26 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:36:26 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:36:26 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:36:26 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:36:26 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc53a7a8c6.png
+)
+
+[26-Apr-2025 14:36:26 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:36:26 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:36:26 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => mezhkomnatnaya-dver-mascot-8451-mkls-matovyy-klassicheskiy-seryy.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpC045.tmp
+            [error] => 0
+            [size] => 152489
+        )
+
+)
+
+[26-Apr-2025 14:36:26 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:36:26 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:36:26 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:36:26 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:36:26 Europe/Moscow] Started transaction
+[26-Apr-2025 14:36:26 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:36:26 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc53a85db7.png
+[26-Apr-2025 14:36:26 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc53a85db7.png
+[26-Apr-2025 14:36:26 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc53a7a8c6.png
+[26-Apr-2025 14:36:26 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:36:26 Europe/Moscow] Processing username update
+[26-Apr-2025 14:36:26 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:36:26 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:36:26 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:36:26 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:36:26 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc53a85db7.png
+)
+
+[26-Apr-2025 14:36:34 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:36:34 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:36:34 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-businessman-3331478.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpE042.tmp
+            [error] => 0
+            [size] => 24525
+        )
+
+)
+
+[26-Apr-2025 14:36:34 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:36:34 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:36:34 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:36:34 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:36:34 Europe/Moscow] Started transaction
+[26-Apr-2025 14:36:34 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:36:34 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc5429be7e.png
+[26-Apr-2025 14:36:34 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc5429be7e.png
+[26-Apr-2025 14:36:34 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc53a85db7.png
+[26-Apr-2025 14:36:34 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:36:34 Europe/Moscow] Processing username update
+[26-Apr-2025 14:36:34 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:36:34 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:36:34 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:36:34 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:36:34 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc5429be7e.png
+)
+
+[26-Apr-2025 14:36:34 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:36:34 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:36:34 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-businessman-3331478.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpE043.tmp
+            [error] => 0
+            [size] => 24525
+        )
+
+)
+
+[26-Apr-2025 14:36:34 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:36:34 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:36:34 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:36:34 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:36:34 Europe/Moscow] Started transaction
+[26-Apr-2025 14:36:34 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:36:34 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc542a8b45.png
+[26-Apr-2025 14:36:34 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc542a8b45.png
+[26-Apr-2025 14:36:34 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc5429be7e.png
+[26-Apr-2025 14:36:34 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:36:34 Europe/Moscow] Processing username update
+[26-Apr-2025 14:36:34 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:36:34 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:36:34 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:36:34 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:36:34 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc542a8b45.png
+)
+
+[26-Apr-2025 14:36:34 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:36:34 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:36:34 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-businessman-3331478.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpE063.tmp
+            [error] => 0
+            [size] => 24525
+        )
+
+)
+
+[26-Apr-2025 14:36:34 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:36:34 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:36:34 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:36:34 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:36:34 Europe/Moscow] Started transaction
+[26-Apr-2025 14:36:34 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:36:34 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc542af4c3.png
+[26-Apr-2025 14:36:34 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc542af4c3.png
+[26-Apr-2025 14:36:34 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc542a8b45.png
+[26-Apr-2025 14:36:34 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:36:34 Europe/Moscow] Processing username update
+[26-Apr-2025 14:36:34 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:36:34 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:36:34 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:36:34 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:36:34 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc542af4c3.png
+)
+
+[26-Apr-2025 14:37:23 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:37:23 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:37:23 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-businessman-3331478.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpA104.tmp
+            [error] => 0
+            [size] => 24525
+        )
+
+)
+
+[26-Apr-2025 14:37:23 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:37:23 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:37:23 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:37:23 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:37:23 Europe/Moscow] Started transaction
+[26-Apr-2025 14:37:23 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:37:23 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc573efd03.png
+[26-Apr-2025 14:37:23 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc573efd03.png
+[26-Apr-2025 14:37:23 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc542af4c3.png
+[26-Apr-2025 14:37:23 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:37:23 Europe/Moscow] Processing username update
+[26-Apr-2025 14:37:23 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:37:23 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:37:23 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:37:23 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:37:23 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc573efd03.png
+)
+
+[26-Apr-2025 14:37:24 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:37:24 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:37:24 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-businessman-3331478.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpA105.tmp
+            [error] => 0
+            [size] => 24525
+        )
+
+)
+
+[26-Apr-2025 14:37:24 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:37:24 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:37:24 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:37:24 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:37:24 Europe/Moscow] Started transaction
+[26-Apr-2025 14:37:24 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:37:24 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc574034b8.png
+[26-Apr-2025 14:37:24 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc574034b8.png
+[26-Apr-2025 14:37:24 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc573efd03.png
+[26-Apr-2025 14:37:24 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:37:24 Europe/Moscow] Processing username update
+[26-Apr-2025 14:37:24 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:37:24 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:37:24 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:37:24 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:37:24 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc574034b8.png
+)
+
+[26-Apr-2025 14:37:24 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:37:24 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:37:24 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-businessman-3331478.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpA116.tmp
+            [error] => 0
+            [size] => 24525
+        )
+
+)
+
+[26-Apr-2025 14:37:24 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:37:24 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:37:24 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:37:24 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:37:24 Europe/Moscow] Started transaction
+[26-Apr-2025 14:37:24 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:37:24 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc5740c045.png
+[26-Apr-2025 14:37:24 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc5740c045.png
+[26-Apr-2025 14:37:24 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc574034b8.png
+[26-Apr-2025 14:37:24 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:37:24 Europe/Moscow] Processing username update
+[26-Apr-2025 14:37:24 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:37:24 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:37:24 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:37:24 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:37:24 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc5740c045.png
+)
+
+[26-Apr-2025 14:37:35 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:37:35 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:37:35 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-accounting-9428253.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpCEBF.tmp
+            [error] => 0
+            [size] => 18082
+        )
+
+)
+
+[26-Apr-2025 14:37:35 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:37:35 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:37:35 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:37:35 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:37:35 Europe/Moscow] Started transaction
+[26-Apr-2025 14:37:35 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:37:35 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc57faa01f.png
+[26-Apr-2025 14:37:35 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc57faa01f.png
+[26-Apr-2025 14:37:35 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc5740c045.png
+[26-Apr-2025 14:37:35 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:37:35 Europe/Moscow] Processing username update
+[26-Apr-2025 14:37:35 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:37:35 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:37:35 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:37:35 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:37:35 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc57faa01f.png
+)
+
+[26-Apr-2025 14:37:35 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:37:35 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:37:35 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-accounting-9428253.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpCEC0.tmp
+            [error] => 0
+            [size] => 18082
+        )
+
+)
+
+[26-Apr-2025 14:37:35 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:37:35 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:37:35 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:37:35 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:37:35 Europe/Moscow] Started transaction
+[26-Apr-2025 14:37:35 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:37:35 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc57fb0bc6.png
+[26-Apr-2025 14:37:35 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc57fb0bc6.png
+[26-Apr-2025 14:37:35 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc57faa01f.png
+[26-Apr-2025 14:37:35 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:37:35 Europe/Moscow] Processing username update
+[26-Apr-2025 14:37:35 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:37:35 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:37:35 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:37:35 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:37:35 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc57fb0bc6.png
+)
+
+[26-Apr-2025 14:37:35 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:37:35 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:37:35 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => free-icon-accounting-9428253.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpCED0.tmp
+            [error] => 0
+            [size] => 18082
+        )
+
+)
+
+[26-Apr-2025 14:37:35 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:37:35 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:37:35 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:37:35 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:37:35 Europe/Moscow] Started transaction
+[26-Apr-2025 14:37:35 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:37:35 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc57fb79c3.png
+[26-Apr-2025 14:37:35 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc57fb79c3.png
+[26-Apr-2025 14:37:35 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc57fb0bc6.png
+[26-Apr-2025 14:37:35 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:37:35 Europe/Moscow] Processing username update
+[26-Apr-2025 14:37:35 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:37:35 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:37:35 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:37:35 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:37:35 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc57fb79c3.png
+)
+
+[26-Apr-2025 14:38:47 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:38:47 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:38:47 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => ДГО Зигзаг.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpE7C3.tmp
+            [error] => 0
+            [size] => 378943
+        )
+
+)
+
+[26-Apr-2025 14:38:47 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:38:47 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:38:47 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:38:47 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:38:47 Europe/Moscow] Started transaction
+[26-Apr-2025 14:38:47 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:38:47 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc5c79d385.png
+[26-Apr-2025 14:38:47 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc5c79d385.png
+[26-Apr-2025 14:38:47 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc57fb79c3.png
+[26-Apr-2025 14:38:47 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:38:47 Europe/Moscow] Processing username update
+[26-Apr-2025 14:38:47 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:38:47 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:38:47 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:38:47 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:38:47 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc5c79d385.png
+)
+
+[26-Apr-2025 14:38:47 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:38:47 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:38:47 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => ДГО Зигзаг.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpE7E4.tmp
+            [error] => 0
+            [size] => 378943
+        )
+
+)
+
+[26-Apr-2025 14:38:47 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:38:47 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:38:47 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:38:47 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:38:47 Europe/Moscow] Started transaction
+[26-Apr-2025 14:38:47 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:38:47 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc5c7a3d5d.png
+[26-Apr-2025 14:38:47 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc5c7a3d5d.png
+[26-Apr-2025 14:38:47 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc5c79d385.png
+[26-Apr-2025 14:38:47 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:38:47 Europe/Moscow] Processing username update
+[26-Apr-2025 14:38:47 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:38:47 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:38:47 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:38:47 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:38:47 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc5c7a3d5d.png
+)
+
+[26-Apr-2025 14:38:47 Europe/Moscow] === Starting profile update request ===
+[26-Apr-2025 14:38:47 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[26-Apr-2025 14:38:47 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => ДГО Зигзаг.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpE7E3.tmp
+            [error] => 0
+            [size] => 378943
+        )
+
+)
+
+[26-Apr-2025 14:38:47 Europe/Moscow] Processing update for user ID: 105
+[26-Apr-2025 14:38:47 Europe/Moscow] Checking user existence for ID: 105
+[26-Apr-2025 14:38:47 Europe/Moscow] Binding parameter for user check: 105
+[26-Apr-2025 14:38:47 Europe/Moscow] Check query result rows: 1
+[26-Apr-2025 14:38:47 Europe/Moscow] Started transaction
+[26-Apr-2025 14:38:47 Europe/Moscow] Processing avatar upload
+[26-Apr-2025 14:38:47 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_680cc5c7b118c.png
+[26-Apr-2025 14:38:47 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_680cc5c7b118c.png
+[26-Apr-2025 14:38:47 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc5c7a3d5d.png
+[26-Apr-2025 14:38:47 Europe/Moscow] Avatar path updated in database
+[26-Apr-2025 14:38:47 Europe/Moscow] Processing username update
+[26-Apr-2025 14:38:47 Europe/Moscow] Username and bio updated successfully
+[26-Apr-2025 14:38:47 Europe/Moscow] Transaction committed
+[26-Apr-2025 14:38:47 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[26-Apr-2025 14:38:47 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[26-Apr-2025 14:38:47 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_680cc5c7b118c.png
+)
+
+[12-May-2025 14:17:25 Europe/Moscow] === Starting profile update request ===
+[12-May-2025 14:17:25 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[12-May-2025 14:17:25 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => mezhkomnatnaya-dver-freedom-4226-sttb-soft-tach-tyeplyy-belyy.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpB9DF.tmp
+            [error] => 0
+            [size] => 131252
+        )
+
+)
+
+[12-May-2025 14:17:25 Europe/Moscow] Processing update for user ID: 105
+[12-May-2025 14:17:25 Europe/Moscow] Checking user existence for ID: 105
+[12-May-2025 14:17:25 Europe/Moscow] Binding parameter for user check: 105
+[12-May-2025 14:17:25 Europe/Moscow] Check query result rows: 1
+[12-May-2025 14:17:25 Europe/Moscow] Started transaction
+[12-May-2025 14:17:25 Europe/Moscow] Processing avatar upload
+[12-May-2025 14:17:25 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_6821d8c5c956a.png
+[12-May-2025 14:17:25 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_6821d8c5c956a.png
+[12-May-2025 14:17:25 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_680cc5c7b118c.png
+[12-May-2025 14:17:25 Europe/Moscow] Avatar path updated in database
+[12-May-2025 14:17:25 Europe/Moscow] Processing username update
+[12-May-2025 14:17:25 Europe/Moscow] Username and bio updated successfully
+[12-May-2025 14:17:25 Europe/Moscow] Transaction committed
+[12-May-2025 14:17:25 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[12-May-2025 14:17:25 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[12-May-2025 14:17:25 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_6821d8c5c956a.png
+)
+
+[12-May-2025 14:17:25 Europe/Moscow] === Starting profile update request ===
+[12-May-2025 14:17:25 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[12-May-2025 14:17:25 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => mezhkomnatnaya-dver-freedom-4226-sttb-soft-tach-tyeplyy-belyy.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpB9F0.tmp
+            [error] => 0
+            [size] => 131252
+        )
+
+)
+
+[12-May-2025 14:17:25 Europe/Moscow] Processing update for user ID: 105
+[12-May-2025 14:17:25 Europe/Moscow] Checking user existence for ID: 105
+[12-May-2025 14:17:25 Europe/Moscow] Binding parameter for user check: 105
+[12-May-2025 14:17:25 Europe/Moscow] Check query result rows: 1
+[12-May-2025 14:17:25 Europe/Moscow] Started transaction
+[12-May-2025 14:17:25 Europe/Moscow] Processing avatar upload
+[12-May-2025 14:17:25 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_6821d8c5d0a81.png
+[12-May-2025 14:17:25 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_6821d8c5d0a81.png
+[12-May-2025 14:17:25 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_6821d8c5c956a.png
+[12-May-2025 14:17:25 Europe/Moscow] Avatar path updated in database
+[12-May-2025 14:17:25 Europe/Moscow] Processing username update
+[12-May-2025 14:17:25 Europe/Moscow] Username and bio updated successfully
+[12-May-2025 14:17:25 Europe/Moscow] Transaction committed
+[12-May-2025 14:17:25 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[12-May-2025 14:17:25 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[12-May-2025 14:17:25 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_6821d8c5d0a81.png
+)
+
+[12-May-2025 14:17:25 Europe/Moscow] === Starting profile update request ===
+[12-May-2025 14:17:25 Europe/Moscow] POST data: Array
+(
+    [username] => Suhar32
+    [bio] => 
+)
+
+[12-May-2025 14:17:25 Europe/Moscow] FILES data: Array
+(
+    [avatar] => Array
+        (
+            [name] => mezhkomnatnaya-dver-freedom-4226-sttb-soft-tach-tyeplyy-belyy.png
+            [type] => image/png
+            [tmp_name] => C:\OSPanel\userdata\temp\upload\phpB9F1.tmp
+            [error] => 0
+            [size] => 131252
+        )
+
+)
+
+[12-May-2025 14:17:25 Europe/Moscow] Processing update for user ID: 105
+[12-May-2025 14:17:25 Europe/Moscow] Checking user existence for ID: 105
+[12-May-2025 14:17:25 Europe/Moscow] Binding parameter for user check: 105
+[12-May-2025 14:17:25 Europe/Moscow] Check query result rows: 1
+[12-May-2025 14:17:25 Europe/Moscow] Started transaction
+[12-May-2025 14:17:25 Europe/Moscow] Processing avatar upload
+[12-May-2025 14:17:25 Europe/Moscow] Attempting to move uploaded file to: assets/images/profile/avatar_6821d8c5db94e.png
+[12-May-2025 14:17:25 Europe/Moscow] File successfully uploaded to: assets/images/profile/avatar_6821d8c5db94e.png
+[12-May-2025 14:17:25 Europe/Moscow] Deleting old avatar: assets/images/profile/avatar_6821d8c5d0a81.png
+[12-May-2025 14:17:25 Europe/Moscow] Avatar path updated in database
+[12-May-2025 14:17:25 Europe/Moscow] Processing username update
+[12-May-2025 14:17:25 Europe/Moscow] Username and bio updated successfully
+[12-May-2025 14:17:25 Europe/Moscow] Transaction committed
+[12-May-2025 14:17:25 Europe/Moscow] Fatal error in profile update: Call to a member function bind_param() on boolean
+[12-May-2025 14:17:25 Europe/Moscow] Stack trace: #0 C:\OSPanel\domains\TEST2\update_profile.php(177): logUserActivity(105, 'update_profile')
+#1 {main}
+[12-May-2025 14:17:25 Europe/Moscow] Final response: Array
+(
+    [success] => 
+    [message] => Критическая ошибка при обновлении профиля
+    [avatar_path] => assets/images/profile/avatar_6821d8c5db94e.png
+)
+
